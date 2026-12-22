@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Swift Package Manager: compilação e pacotes baixados
+.build/
+/Packages
+
+# Xcode: arquivos que ele gera ao abrir o pacote (workspace, esquemas, dados pessoais)
+.swiftpm/
+xcuserdata/
+*.xcuserstate
+DerivedData/
+*.xcresult
+
+# Credenciais de registros de pacotes
+.netrc
+
+# Saída gerada por gerar-projeto.sh
+projeto.txt
+gerar-projeto.sh

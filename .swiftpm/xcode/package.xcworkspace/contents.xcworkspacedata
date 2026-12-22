@@ -7,5 +7,9 @@
       <FileRef
          location = "group:Package.swift">
       </FileRef>
+      <FileSystemSynchronizedGroup
+         location = "group:Sources"
+         name = "Sources">
+      </FileSystemSynchronizedGroup>
    </Group>
 </Workspace>

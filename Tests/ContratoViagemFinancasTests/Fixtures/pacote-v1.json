@@ -1,0 +1,30 @@
+{
+  "despesas" : [
+    {
+      "categoria" : "combustivel",
+      "data" : "2026-11-15T15:30:00.000Z",
+      "descricao" : "Posto Shell",
+      "id" : "8E1B6C4A-2F3D-4B7E-9A10-1C2D3E4F5A6B",
+      "local" : {
+        "latitude" : -27.5954,
+        "longitude" : -48.548,
+        "nome" : "Posto Shell Centro"
+      },
+      "valor" : "230.5"
+    },
+    {
+      "categoria" : "pedagio",
+      "data" : "2026-11-16T09:12:30.000Z",
+      "descricao" : "Pedágio",
+      "id" : "0F9E8D7C-6B5A-4D3C-8B2A-1F0E9D8C7B6A",
+      "valor" : "12.4"
+    }
+  ],
+  "geradoEm" : "2026-11-20T18:00:00.000Z",
+  "versao" : 1,
+  "viagem" : {
+    "chave" : 1794700000000,
+    "nome" : "Floripa",
+    "rota" : "São Paulo -> Florianópolis"
+  }
+}

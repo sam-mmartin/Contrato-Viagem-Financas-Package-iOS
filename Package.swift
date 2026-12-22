@@ -4,5 +4,15 @@
 import PackageDescription
 
 let package = Package(
-    name: "ContratoViagemFinancas"
+    name: "ContratoViagemFinancas",
+    platforms: [.iOS(.v26), .macOS(.v13)],
+    products: [
+        .library(name: "ContratoViagemFinancas", targets: ["ContratoViagemFinancas"]),
+    ],
+    targets: [
+        .target(name: "ContratoViagemFinancas"),
+        .testTarget(name: "ContratoViagemFinancasTests",
+                   dependencies: ["ContratoViagemFinancas"],
+                    resources: [.copy("Fixtures")]),
+    ]
 )
